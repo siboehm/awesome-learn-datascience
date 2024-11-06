@@ -10,6 +10,7 @@ No previous knowledge is required but Python and statistics basics will definite
 - [Explanation of important vocabulary](https://www.quora.com/What-is-the-difference-between-Data-Analytics-Data-Analysis-Data-Mining-Data-Science-Machine-Learning-and-Big-Data-1?share=1) - Differentiation of Big Data, Machine Learning, Data Science.
 - [Data Science for Business (Book)](https://amzn.to/2voPJUi) - An introduction to Data Science and its use as a business asset.
 - [Data Science Process: A Beginner’s Comprehensive Guide](https://www.scaler.com/blog/data-science-process/) - Technical Skills for the Data Science: This emphasizes the practical skills needed throughout the data science process.
+- [Data Science Roadmap: An In-Depth Guide](https://www.appliedaicourse.com/blog/data-science-roadmap/) - Step-by-Step Guide to Launching a Successful Career in the data science domain.
 
 ## Common Algorithms and Procedures
 
