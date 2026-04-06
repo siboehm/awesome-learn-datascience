@@ -4,6 +4,7 @@
 
 No previous knowledge is required but Python and statistics basics will definitely come in handy. These resources have been used successfully for many beginners at my local Data Science student group [ML-KA](http://ml-ka.de/).
 
+- [guardian-agent-prompts](https://github.com/milkomida77/guardian-agent-prompts) - 49 production-tested AI agent system prompts for data science learning workflow orchestration, automated ML education pipeline management, and multi-agent coordination. MIT licensed.
 ## What is Data Science?
 
 - ['What is Data Science?' on Quora](https://www.quora.com/What-is-data-science)
