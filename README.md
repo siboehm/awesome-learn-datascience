@@ -32,6 +32,7 @@ This list covers only Python, as many are already familiar with this language. [
 
 - [YouTube tutorial series by sentdex](https://www.youtube.com/watch?v=oVp1vrfL_w4&list=PLQVvvaa0QuDe8XSftW-RAxdo6OmaeL85M)
 - [Interactive Python tutorial website](http://www.learnpython.org/)
+- [Python & Data Analysis Course](https://pyda-course.online) - Free, structured, browser-based course covering Python fundamentals through pandas and exploratory data analysis, with weekly progression and exercises rather than a single tutorial.
 
 ### numpy
 [numpy](http://www.numpy.org/) is a Python library which provides large multidimensional arrays and fast mathematical operations on them.
