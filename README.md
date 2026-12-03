@@ -83,6 +83,7 @@ Sorted by increasing complexity.
 - [Awesome Data Science](https://github.com/bulutyazilim/awesome-datascience)
 - [Data Science Python](https://github.com/ujjwalkarn/DataSciencePython)
 - [Machine Learning Tutorials](https://github.com/ujjwalkarn/Machine-Learning-Tutorials)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - An index of robot-learning datasets, benchmarks, and simulators for further study.
 
 ## Contribute
 
